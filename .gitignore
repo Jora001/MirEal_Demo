@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+data/
+
+# Vendor product photos (copyright of the manufacturers), kept locally only
+docs/devices/

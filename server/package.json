@@ -1,0 +1,21 @@
+{
+  "name": "mireal-server",
+  "version": "2.0.0",
+  "private": true,
+  "description": "MirEal API: Node.js + Express + MySQL",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test test/model.test.js test/grid.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.5",
+    "express": "^4.22.3",
+    "mysql2": "^3.24.5"
+  },
+  "license": "MIT"
+}
